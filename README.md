@@ -33,8 +33,8 @@ node index.js
 | `npm install -g typescript` | Installs the compiler for your whole machine |
 | `tsc --version` | Checks that the install worked |
 | `tsc --init` | Creates a `tsconfig.json` with the compiler settings |
-| `tsc hello.ts` | Compiles `hello.ts` into `hello.js` |
-| `node hello.js` | Runs the compiled JavaScript |
+| `tsc index.ts` | Compiles `index.ts` into `index.js` |
+| `node index.js` | Runs the compiled JavaScript |
 
 ### 2. Why types?
 
